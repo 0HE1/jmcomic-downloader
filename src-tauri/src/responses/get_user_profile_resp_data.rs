@@ -11,6 +11,7 @@ pub struct GetUserProfileRespData {
     pub email: String,
     pub emailverified: String,
     pub photo: String,
+    #[serde(default)]
     pub fname: String,
     pub gender: String,
     pub message: Option<String>,
